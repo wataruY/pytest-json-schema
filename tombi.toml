@@ -1,0 +1,18 @@
+toml-version = "v1.0.0"
+
+[lsp]
+code-action.enabled = true
+completion.enabled = true
+document-link.enabled = true
+formatting.enabled = true
+goto-declaration.enabled = true
+goto-definition.enabled = true
+goto-type-definition.enabled = true
+hover.enabled = true
+workspace-diagnostic.enabled = true
+
+# Root Schema
+[[schemas]]
+root = "tool.pytest"
+path = "./pytest.json"
+include = ["pyproject.toml"]
